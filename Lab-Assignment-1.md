@@ -25,4 +25,8 @@
 
 ## 4. Contacts Page
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/c1.PNG)
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/c2.PNG)
+
+## OUTPUTS
+## 1. Login and registration page
 
