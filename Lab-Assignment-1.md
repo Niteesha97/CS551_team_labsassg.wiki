@@ -11,7 +11,10 @@
 *Create a board, 3 iterations, at least 5 tasksfor this lab assignment and show the analytics graph in zenhub.
 *Draw the class diagram for school library system.
 
-##  1. Login and Registration Page
+##  1. Login Page
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/l1.PNG)
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/l2.PNG)
+
+## 2. Registration Page
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/l3.PNG)
 
