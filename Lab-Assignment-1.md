@@ -31,5 +31,14 @@
 ## 1. Login and registration page
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/o1.PNG)
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/facebook.PNG)
+
+## 2. About and Contact Pages
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/02.PNG)
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/03.PNG)
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/o4.PNG)
+
+* created source and destination folders under "CS551_team_labsassg " repository.
+Added partner as collaborater and Contribution and commits by each person are shown below:
+
+Created 5 Issues in ZenHub:
+ 
