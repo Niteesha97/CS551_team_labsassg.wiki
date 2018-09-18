@@ -54,5 +54,4 @@ Created 3 iterations and shown below are the burndown charts of them:
 2. Divya: overall source code for homepage in increment 2 and creating of uml class diagram.
 
 ## Class Diagram for School Library Management System using Creatly:
-
-
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/uml.PNG)
