@@ -1,2 +1,16 @@
-## Niteesha Kothinti
-## ## Class id : 31
+## NITEESHA KOTHINTI
+## CLASS ID : 31
+## PARTNER NAME : SAI DIVYA CHENNUPATI
+## PARTNER ID : 7
+
+## OBJECTIVE-
+* To create a login and registration page using Social login by using any of the OAuth 2.0 Service from Social Networking Service Providers like (Facebook, Google, LinkedIn, Yahoo, Twitter, Instagram, etc.).
+* Next home page is created where his page is a Mashup page use any of the web services.Home page should display the user name and contain the logout button.
+*Then about and contact pages are created where Link your GitHub lab assignment repository to an icon/image in the contact page.
+*Create a repository by name "CS5551_teamname_labassignments"Create 2 (Source and Documentation) directories in local GitHub and push it to remoterepository.
+*Create a board, 3 iterations, at least 5 tasksfor this lab assignment and show the analytics graph in zenhub.
+*Draw the class diagram for school library system.
+
+##  1. Login and Registration Page
+### 
+
