@@ -45,4 +45,4 @@ Created 5 Issues in ZenHub:
 
 Created 3 iterations and shown below are the burndown charts of them:
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/inc1.PNG)
-
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/Inc2.PNG)
