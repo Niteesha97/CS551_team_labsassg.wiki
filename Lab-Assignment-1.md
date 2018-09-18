@@ -1,4 +1,4 @@
-## NITEESHA KOTHINTI
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/o1.PNG)## NITEESHA KOTHINTI
 ## CLASS ID : 31
 ## PARTNER NAME : SAI DIVYA CHENNUPATI
 ## PARTNER ID : 7
@@ -29,4 +29,4 @@
 
 ## OUTPUTS
 ## 1. Login and registration page
-
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/o1.PNG)
