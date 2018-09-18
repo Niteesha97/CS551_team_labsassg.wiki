@@ -34,12 +34,14 @@ Here in registration page code above consists of the CSS3 styles which gives the
 ## 1. Login and registration page
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/o1.PNG)
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/facebook.PNG)
+
 Here the login page is where the user give the username and password and then user logs in into the page whereas we can also login with facebook credentials of the user. If the user does not have the account then the user can register and open a new account.
 
 ## 2. About and Contact Pages
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/02.PNG)
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/03.PNG)
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/o4.PNG)
+
 The about page above describes about the project details and the contact page consists of the team members information. Here in this contact page the image is linked to the github account where if the user clicks the image it directs to the github account directly. 
 
 * Created source and documentation folders under "CS551_team_labsassg " repository. The source codes are kept under source folder whereas the images and screenshots are kept under documentation folder.
