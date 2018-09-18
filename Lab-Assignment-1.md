@@ -55,3 +55,7 @@ Created 3 iterations and shown below are the burndown charts of them:
 
 ## Class Diagram for School Library Management System using Creatly:
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/uml.PNG)
+
+## References
+* https://w3schools.com
+* https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/wiki/Lab-Assignment-1
