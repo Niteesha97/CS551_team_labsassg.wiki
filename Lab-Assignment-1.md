@@ -21,3 +21,7 @@
 
 ## 3. About Page
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/a1.PNG)
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/a2.PNG)
+
+## 4. Contacts Page
+
