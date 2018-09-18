@@ -17,4 +17,6 @@
 
 ## 2. Registration Page
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/l3.PNG)
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/l4.PNG)
 
+## 3. About Page
