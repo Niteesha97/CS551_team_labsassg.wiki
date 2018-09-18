@@ -13,5 +13,5 @@
 
 ##  1. Login and Registration Page
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/l1.PNG)
-
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/l2.PNG)
 
