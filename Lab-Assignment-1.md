@@ -41,4 +41,7 @@
 Added partner as collaborater and Contribution and commits by each person are shown below:
 
 Created 5 Issues in ZenHub:
- 
+ ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/ZENHUB1.PNG)
+
+Created 3 iterations and shown below are the burndown charts of them:
+
