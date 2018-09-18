@@ -46,3 +46,13 @@ Created 5 Issues in ZenHub:
 Created 3 iterations and shown below are the burndown charts of them:
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/inc1.PNG)
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/Inc2.PNG)
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/documentation/Inc3.PNG)
+
+*Contributions done by the partners:
+1. Niteesha : web application design and UI enhancements using html,CSS3 in increments 1 and 3
+
+2. Divya: overall source code for homepage in increment 2 and creating of uml class diagram.
+
+## Class Diagram for School Library Management System using Creatly:
+
+
