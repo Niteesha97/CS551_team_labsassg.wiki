@@ -90,4 +90,4 @@ https://www.youtube.com/channel/UCKgu6LuW7IEIxXO9rihOYMQ?view_as=subscriber
 * https://youtu.be/QETnC6SEwa0
 * https://www.kdnuggets.com/2017/02/machine-learning-data-science-apis-updated.html
 * www.google.com
-*CS551 ASE Spreedsheet
+* CS551 ASE Spreedsheet
