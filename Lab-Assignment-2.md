@@ -36,21 +36,31 @@ If the user do not have account, then he clicks on the signup button in welcome 
 The above screenshot is shown when the user login in into the account. In this webpage we have used 2 Api's youtube and Uclassify.
 
 ### Youtube API
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/ionic%20documentation/yt%20op.PNG)
 
 The application gets top 50 videos based on views.
+### Code Snippets
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/ionic%20documentation/youtube%20video.JPG)
+
 ### UClassify
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/ionic%20documentation/coder%20op.PNG)
 
 Displays the positive and negative percent of the word entered. I have generated the keys and used it in our application.
+### Code Snippets
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/ionic%20documentation/u%20classifier.JPG)
 
 ## TEST CASES
 1) Check if user exists :
-
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/ionic%20documentation/user%20exists.PNG)
 
 2) Check if both passwords match : 
-
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/ionic%20documentation/psswrd%20check.PNG)
 
 ## plug in
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/ionic%20documentation/plugin.PNG)
 
+### Code Snippet
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/ionic%20documentation/barcode%20scanner%20(1).JPG)
 
 
 ## ANDROID APPLICATION
