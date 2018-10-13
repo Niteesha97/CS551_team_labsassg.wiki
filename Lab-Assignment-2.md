@@ -21,6 +21,7 @@
 It is the opening page where we  have two fields signup and login. It is the page where the user can login if we have account and signup if we are new to the website.
 
 ###  2) Login Page
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/ionic%20documentation/ionic%20input%20page.JPG)
 
 Above is the login page where the user need to enter the valid username and password to enter into the account. 
 
