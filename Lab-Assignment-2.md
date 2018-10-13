@@ -14,4 +14,35 @@
 2)Testing : Write at least 3-unit test cases related to your application.
 3)Plugin : Use at least one Cordova plugin related to your project. 
 
-## 
+## IONIC APPLICATION
+## 1) Welcome page
+
+It is the opening page where we  have two fields signup and login. It is the page where the user can login if we have account and signup if we are new to the website.
+
+## 2) Login Page
+
+Above is the login page where the user need to enter the valid username and password to enter into the account. 
+
+## 3) Register Page
+
+If the user do not have account, then he clicks on the signup button in welcome page which leads to the register page which is shown above. In this page user needs to enter username, firstname, lastname, password and confirm password and creates the account.
+
+## 4) Home Page
+
+The above screenshot is shown when the user login in into the account. In this webpage we have used 2 Api's youtube and Uclassify.
+
+### Youtube API
+
+The application gets top 50 videos based on views.
+### UClassify
+
+Displays the positive and negative percent of the word entered. I have generated the keys and used it in our application.
+
+## TEST CASES
+1) Check if user exists :
+
+
+2) Check if both passwords match : 
+
+
+## plug in
