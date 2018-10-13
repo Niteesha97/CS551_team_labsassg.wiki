@@ -66,16 +66,28 @@ Displays the positive and negative percent of the word entered. I have generated
 ## ANDROID APPLICATION
 ### PROCEDURE :
 ### 1) Login Page
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/android%20documentation/login.JPG)
 
 First we create a login page which consists of two feilds username and password and another button where we can login through our gmail account credentials.
 
 ### 2) Register Page
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/android%20documentation/signup.JPG)
 
 As i have already registered into gmail account the above screenshot is blur.
 
 ### FireBase
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/android%20documentation/firebase%20auth.PNG)
 
 The above is the enabling of the email/password so we can log in into.
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/android%20documentation/key.PNG)
 
 The above screenshot shows the key created when the user logs in.
 
+## YOUTUBE VIDEO LINK
+https://www.youtube.com/channel/UCKgu6LuW7IEIxXO9rihOYMQ?view_as=subscriber
+
+## REFERENCES
+* https://youtu.be/QETnC6SEwa0
+* https://www.kdnuggets.com/2017/02/machine-learning-data-science-apis-updated.html
+* www.google.com
+*CS551 ASE Spreedsheet
