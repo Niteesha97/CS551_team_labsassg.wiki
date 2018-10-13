@@ -26,6 +26,7 @@ It is the opening page where we  have two fields signup and login. It is the pag
 Above is the login page where the user need to enter the valid username and password to enter into the account. 
 
 ###  3) Register Page
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/ionic%20documentation/signup%20page.JPG)
 
 If the user do not have account, then he clicks on the signup button in welcome page which leads to the register page which is shown above. In this page user needs to enter username, firstname, lastname, password and confirm password and creates the account.
 
