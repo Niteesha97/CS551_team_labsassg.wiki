@@ -31,6 +31,7 @@ Above is the login page where the user need to enter the valid username and pass
 If the user do not have account, then he clicks on the signup button in welcome page which leads to the register page which is shown above. In this page user needs to enter username, firstname, lastname, password and confirm password and creates the account.
 
 ###  4) Home Page
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/ionic%20documentation/ionic%20mashup%20page.JPG)
 
 The above screenshot is shown when the user login in into the account. In this webpage we have used 2 Api's youtube and Uclassify.
 
