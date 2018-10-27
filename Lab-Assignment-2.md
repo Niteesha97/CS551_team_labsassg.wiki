@@ -37,8 +37,10 @@ This is the ouput here we capture the image and image gets recognized and the na
 
 Above screenshots are the code for the bar code scanner. Here we write the code and in the manifest file we give the intent and label as the bar coder.
 ## OUTPUTS
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/documentation/barcode%20scanner%20app%20screen.jpg)
 
-
+This is the bar coder scanner page when we compile it comes where here we get the page where we give the permissions to take the image and record the videos.
+ 
 
 
 ## YOUTUBE VIDEO LINK
