@@ -52,10 +52,9 @@ This is the bar coder scanner page when we compile it comes where here we get th
 In above screenshot we take the picture of the product and the bar cide is displayed. 
 
 ## YOUTUBE VIDEO LINK
-
+https://youtu.be/NdrLXymGjLs
 
 ## REFERENCES
 * https://youtu.be/QETnC6SEwa0
-* https://www.kdnuggets.com/2017/02/machine-learning-data-science-apis-updated.html
 * www.google.com
 * CS551 ASE Spreedsheet
