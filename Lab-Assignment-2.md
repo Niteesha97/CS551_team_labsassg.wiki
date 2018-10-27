@@ -26,6 +26,14 @@ here we have the given url and we have to go into the website and create our own
 here this is the ibm watson image recognition code. In this we have created the fields button click on the camera icon to capture image by clicking on it the camera opens and we capture the image and then we created another one that is ok button. By clicking on that the image gets recognized and we get the image name using the visual recognition. This we got by going into the ibm watson website and enabling the visual recognition and creating particular keys.
 ### OUTPUTS
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/documentation/calorie%20counter%20output%201.jpg)
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/documentation/calorie%20counter%20output%202.jpg)
+This is the ouput here we capture the image and image gets recognized and the name is displayed below using ibm watson visual recognition and down we also got the calories using nutrtion ix.
+
+## ANDROID APPLICATION
+## CODE SNIPPETS
+### Barcode Scanner
+
+
 
 ## YOUTUBE VIDEO LINK
 https://www.youtube.com/channel/UCKgu6LuW7IEIxXO9rihOYMQ?view_as=subscriber
