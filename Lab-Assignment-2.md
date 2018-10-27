@@ -18,6 +18,9 @@
 Ionic application contains the watson calorie counter where we have used two mashups: one is from ibm watson visual image recognition and one is the nutritionix.
 ### CODE SNIPPETS
 ### nutrition ix code
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/documentation/calorie%20counter%20retrieving%20values%20from%20nutritionix.JPG)
+here we have the given url and we have to go into the website and create our own app id and app key and give it in the code by this the connection occurs.
+### ibm watson code
 
 ## YOUTUBE VIDEO LINK
 https://www.youtube.com/channel/UCKgu6LuW7IEIxXO9rihOYMQ?view_as=subscriber
