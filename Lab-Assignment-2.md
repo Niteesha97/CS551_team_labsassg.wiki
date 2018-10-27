@@ -33,6 +33,11 @@ This is the ouput here we capture the image and image gets recognized and the na
 ## CODE SNIPPETS
 ### Barcode Scanner
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/documentation/barcode%20app%20code%201.JPG)
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/documentation/barcode%20android%20manifest.JPG)
+
+Above screenshots are the code for the bar code scanner. Here we write the code and in the manifest file we give the intent and label as the bar coder.
+## OUTPUTS
+
 
 
 
