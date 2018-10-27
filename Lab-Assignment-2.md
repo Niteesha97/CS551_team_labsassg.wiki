@@ -32,6 +32,7 @@ This is the ouput here we capture the image and image gets recognized and the na
 ## ANDROID APPLICATION
 ## CODE SNIPPETS
 ### Barcode Scanner
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/documentation/barcode%20app%20code%201.JPG)
 
 
 
