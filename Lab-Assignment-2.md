@@ -22,6 +22,10 @@ Ionic application contains the watson calorie counter where we have used two mas
 here we have the given url and we have to go into the website and create our own app id and app key and give it in the code by this the connection occurs.
 ### ibm watson code
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/documentation/watson%20calorie%20counter%20app%20code%201.JPG)
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/Lab%202/documentation/watson%20calorie%20counter%20app%20code%202.JPG)
+here this is the ibm watson image recognition code. In this we have created the fields button click on the camera icon to capture image by clicking on it the camera opens and we capture the image and then we created another one that is ok button. By clicking on that the image gets recognized and we get the image name using the visual recognition. This we got by going into the ibm watson website and enabling the visual recognition and creating particular keys.
+### OUTPUTS
+
 ## YOUTUBE VIDEO LINK
 https://www.youtube.com/channel/UCKgu6LuW7IEIxXO9rihOYMQ?view_as=subscriber
 
