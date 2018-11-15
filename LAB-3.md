@@ -45,14 +45,18 @@ Adding task 1
 
 Adding task 2
 
+
 ![](https://github.com/saidivyachennupati/cs5551_team9_labassignment/blob/master/Lab%203/Documentation/task%202%20is%20added.JPG?raw=true)
 
 
 Deleting task 1
+
+
 ![](https://github.com/saidivyachennupati/cs5551_team9_labassignment/blob/master/Lab%203/Documentation/task%201%20is%20deleted.JPG?raw=true)
 
 
 Updating 
+
 
 ![](https://github.com/saidivyachennupati/cs5551_team9_labassignment/blob/master/Lab%203/Documentation/updating%20task.JPG?raw=true)
 
