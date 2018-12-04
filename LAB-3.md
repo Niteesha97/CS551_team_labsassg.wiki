@@ -35,5 +35,9 @@ The above code depicts the connection of mongodb and how the connection takes pl
 This shows the scrrenshots of the login page.
 
 ![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/lab%203/lab3/DOCUMENTATION/up1.PNG)
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/lab%203/lab3/DOCUMENTATION/up2.PNG)
+![](https://github.com/Niteesha97/CS551_team_labsassg/blob/master/lab%203/lab3/DOCUMENTATION/search.JPG)
+
+These pages show the ouput for the crud operations.
 
 
